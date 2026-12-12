@@ -1,0 +1,6 @@
+@Domerce.Api_HostAddress = http://localhost:5198
+
+GET {{Domerce.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
